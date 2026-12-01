@@ -1,30 +1,37 @@
 [
   {
     "uid": "urn:uuid:53c23ed7-f6ef-532e-83bc-87ffb7692ea2",
-    "updateDate": "2026-12-01T08:52:50.0Z",
+    "updateDate": "2026-12-01T08:56:05.0Z",
     "titleText": "India news briefing, Tuesday, December 1",
-    "mainText": "Here is your India news briefing for Tuesday, December 1.",
+    "mainText": "Good morning. Here's your India news briefing for Tuesday, December 1.",
     "redirectionUrl": "https://news.google.com/?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     "uid": "urn:uuid:35c63b77-283a-5a90-a398-4a0811365789",
-    "updateDate": "2026-12-01T08:52:49.0Z",
+    "updateDate": "2026-12-01T08:56:04.0Z",
     "titleText": "Hyderabad news",
-    "mainText": "Hyderabad top stories. Hyderabad Police Arrest 11 In AIMIM Leader Murtuza Ali Murder Case. Telangana takes Khelo India Youth Games beyond Hyderabad to five districts. Hyderabad cold wave may ease after coldest night; IMD forecasts haze. Delimitation may redraw Telangana's reservation map, SC seats could rise to 28.",
+    "mainText": "We begin in Hyderabad. Five people rescued from fire at Rajendranagar building in Hyderabad. HC suspends jail term for Cyberabad police chief. Hyderabad Police Arrest 11 In AIMIM Leader Murtuza Ali Murder Case. Telangana takes Khelo India Youth Games beyond Hyderabad to five districts.",
     "redirectionUrl": "https://news.google.com/?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     "uid": "urn:uuid:260a6c59-d7c9-5ca7-806f-5bdad0080014",
-    "updateDate": "2026-12-01T08:52:48.0Z",
+    "updateDate": "2026-12-01T08:56:03.0Z",
     "titleText": "Telangana news",
-    "mainText": "Telangana top stories. TS SSC Exam Time Table 2027 PDF OUT Live Updates; Download TS SSC Exam Dates. Madhu Yaskhi Goud Warns KTR over Rajiv Gandhi Statue Remark. Telangana bags record Rs 4,794 crores in GST, posts 28 per cent YoY. Telangana 2027 Holidays List: 23 Negotiable Instruments Act Days.",
+    "mainText": "Now to the rest of Telangana. TS SSC Exam 2027 timetable out: Telangana Class 10 board exams from March 18, complete subject-wise schedule here. List of general, optional holidays in Telangana for 2027. KTR Targets Congress, Predicts K Chandrashekar Rao's Return In 500 Days. Telangana: ED raids in Naxal terror funding case.",
     "redirectionUrl": "https://news.google.com/?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     "uid": "urn:uuid:a93abcb1-e428-50e5-95cb-4dcdadcc4551",
-    "updateDate": "2026-12-01T08:52:47.0Z",
+    "updateDate": "2026-12-01T08:56:02.0Z",
     "titleText": "India news",
-    "mainText": "India top stories. Jo Bachay Hain Sang Samait Lo: Pakistan asks Netflix to block Indian content in tit-for-tat move. Commercial LPG prices hiked 10 rupees/cylinder; ATF hiked 1.37 rupees/litre. Special Parliament session on delimitation: We are against this delimitation because it is going in the hands of Gyanesh Kumar, says Venugopal. Congress MP Prashant Padole 'fit to fly' after sustaining injuries in Nagpur car crash.",
+    "mainText": "And from across the country. Jo Bachay Hain Sang Samait Lo: Pakistan asks Netflix to block Indian content in tit-for-tat move. Special Parliament session on delimitation: We are against this delimitation because it is going in the hands of Gyanesh Kumar, says Venugopal. Congress MP Prashant Padole 'fit to fly' after sustaining injuries in Nagpur car crash. Shah accuses Congress of 'opposing' women's reservation; thanks Pawar, Stalin for support.",
+    "redirectionUrl": "https://news.google.com/?hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+    "uid": "urn:uuid:b45f889a-5211-5d21-843c-a837c00c2f18",
+    "updateDate": "2026-12-01T08:56:01.0Z",
+    "titleText": "Sign-off",
+    "mainText": "That's your briefing for this morning. Have a good day.",
     "redirectionUrl": "https://news.google.com/?hl=en-IN&gl=IN&ceid=IN:en"
   }
 ]
